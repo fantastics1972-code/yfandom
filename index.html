@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Y-Fandom Academy | 데이터 기반 유튜브 떡상의 비밀</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="단순한 카더라가 아닌 데이터 분석과 공학적 알고리즘 이론으로 설계된 유튜브 크리에이터 전문 교육. 4-7-30 법칙과 팬덤 플라이휠로 채널 성장을 과학화하세요.">
+    <meta name="keywords" content="유튜브 알고리즘, 유튜브 떡상, 유튜브 교육, 크리에이터 아카데미, 유튜브 떡상의 비밀, 유튜브 데이터 분석">
+    <meta property="og:title" content="Y-Fandom Academy | 데이터 기반 유튜브 떡상의 비밀">
+    <meta property="og:description" content="공학 박사들이 입증한 데이터 분석과 팬덤 메커니즘. 4-7-30 법칙을 통해 채널을 과학적으로 폭발시키세요.">
+    <meta property="og:type" content="website">
+    
+    <!-- Fonts & Icons -->
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <span class="logo-y">Y</span>-FANDOM <span class="logo-badge">ACADEMY</span>
+            </a>
+            <nav class="nav">
+                <a href="#flywheel" class="nav-link">팬덤 메커니즘</a>
+                <a href="#simulator" class="nav-link">4-7-30 시뮬레이터</a>
+                <a href="#thumbnail-lab" class="nav-link">썸네일 랩</a>
+                <a href="#bridge" class="nav-link">미래 가교</a>
+                <a href="#curriculum" class="nav-link">커리큘럼</a>
+            </nav>
+            <a href="#register" class="btn btn-primary btn-sm btn-header">지원하기</a>
+            <button class="mobile-menu-btn" aria-label="메뉴 열기">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav">
+        <a href="#flywheel" class="mobile-link">팬덤 메커니즘</a>
+        <a href="#simulator" class="mobile-link">4-7-30 시뮬레이터</a>
+        <a href="#thumbnail-lab" class="mobile-link">썸네일 랩</a>
+        <a href="#bridge" class="mobile-link">미래 가교</a>
+        <a href="#curriculum" class="mobile-link">커리큘럼</a>
+        <a href="#register" class="mobile-link btn btn-primary btn-sm">지원하기</a>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-bg-glow"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge-accent">
+                        <i class="fa-solid fa-microchip"></i> 공학 박사들이 입증한 데이터 사이언스
+                    </div>
+                    <h1 class="hero-title">
+                        조회수는 감각이 아닌<br>
+                        <span class="text-gradient">공학적 데이터</span>다
+                    </h1>
+                    <p class="hero-description">
+                        도서 《유튜브 떡상의 비밀》 저자 전상훈·최서연 박사의 직강.<br>
+                        알고리즘의 파도를 만드는 팬덤 구축과 데이터 공식으로 채널을 설계하십시오.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#simulator" class="btn btn-primary">
+                            시뮬레이터 체험 <i class="fa-solid fa-arrow-pointer"></i>
+                        </a>
+                        <a href="#register" class="btn btn-secondary">
+                            선착순 1:1 상담 예약
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-num" data-val="4">0</span>
+                            <span class="stat-label">골든타임(시간)</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num" data-val="7">0</span><span class="stat-suffix">%</span>
+                            <span class="stat-label">목표 클릭률</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num" data-val="30">0</span><span class="stat-suffix">%</span>
+                            <span class="stat-label">평균 시청 지속</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="visual-card-wrapper">
+                        <div class="visual-card">
+                            <div class="visual-card-header">
+                                <div class="dots">
+                                    <span></span><span></span><span></span>
+                                </div>
+                                <div class="title-bar">REAL-TIME DATA FEED</div>
+                            </div>
+                            <div class="visual-card-body">
+                                <div class="chart-header">
+                                    <span>노출 대비 조회수 추이</span>
+                                    <span class="status-indicator active">LIVE STREAMING</span>
+                                </div>
+                                <div class="chart-area">
+                                    <svg class="graph-svg" viewBox="0 0 500 200">
+                                        <defs>
+                                            <linearGradient id="gradient-line" x1="0" y1="0" x2="1" y2="0">
+                                                <stop offset="0%" stop-color="#FF3E3E" />
+                                                <stop offset="50%" stop-color="#FF8A00" />
+                                                <stop offset="100%" stop-color="#8B5CF6" />
+                                            </linearGradient>
+                                            <linearGradient id="gradient-area" x1="0" y1="0" x2="0" y2="1">
+                                                <stop offset="0%" stop-color="#FF3E3E" stop-opacity="0.3" />
+                                                <stop offset="100%" stop-color="#FF3E3E" stop-opacity="0.0" />
+                                            </linearGradient>
+                                        </defs>
+                                        <!-- Grid Lines -->
+                                        <line x1="0" y1="50" x2="500" y2="50" stroke="rgba(255,255,255,0.05)" />
+                                        <line x1="0" y1="100" x2="500" y2="100" stroke="rgba(255,255,255,0.05)" />
+                                        <line x1="0" y1="150" x2="500" y2="150" stroke="rgba(255,255,255,0.05)" />
+                                        
+                                        <!-- Graph Line -->
+                                        <path d="M 0 180 Q 80 170 120 120 T 240 130 T 360 60 T 450 20 L 500 15" fill="none" stroke="url(#gradient-line)" stroke-width="4" stroke-linecap="round" class="graph-path"/>
+                                        <!-- Fill Area -->
+                                        <path d="M 0 180 Q 80 170 120 120 T 240 130 T 360 60 T 450 20 L 500 15 L 500 200 L 0 200 Z" fill="url(#gradient-area)" />
+                                    </svg>
+                                </div>
+                                <div class="channel-stats-row">
+                                    <div class="mini-stat">
+                                        <span class="label">Impression CTR</span>
+                                        <span class="value text-gradient-coral">12.4%</span>
+                                    </div>
+                                    <div class="mini-stat">
+                                        <span class="label">Avg. Duration</span>
+                                        <span class="value text-gradient-purple">42.8%</span>
+                                    </div>
+                                    <div class="mini-stat">
+                                        <span class="label">Viral Algorithm</span>
+                                        <span class="value text-gradient-cyan">ACTIVE</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="floating-badge badge-top">
+                            <i class="fa-solid fa-bolt text-red"></i> <span>ALGORITHM MATCHED</span>
+                        </div>
+                        <div class="floating-badge badge-bottom">
+                            <i class="fa-solid fa-users text-purple"></i> <span>FANDOM ENGAGED</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Fandom Flywheel Section -->
+        <section id="flywheel" class="section flywheel-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">추천 알고리즘의 본질: <span class="text-gradient">팬덤(Fandom)</span></h2>
+                    <p class="section-subtitle">단순한 조회수가 아닙니다. 강력한 팬덤이 알고리즘의 거대한 불소시개가 됩니다.</p>
+                </div>
+                
+                <div class="flywheel-grid">
+                    <div class="flywheel-card animate-on-scroll">
+                        <div class="icon-box red">
+                            <i class="fa-solid fa-fire-flame-curved"></i>
+                        </div>
+                        <h3>초기 활성화의 불소시개</h3>
+                        <p>알고리즘 파도를 일으키는 핵심 동력은 업로드 직후 반응하는 충성 독자(팬덤)입니다. 이들의 즉각적인 클릭과 몰입이 노출 확장을 견인합니다.</p>
+                    </div>
+                    <div class="flywheel-card animate-on-scroll">
+                        <div class="icon-box purple">
+                            <i class="fa-solid fa-arrows-spin"></i>
+                        </div>
+                        <h3>필터 버블(Filter Bubble)</h3>
+                        <p>시청자가 좋아하는 콘텐츠, 광고 단가가 높은 콘텐츠에만 가두어 노출시키는 유튜브 필터 버블의 특성을 기민하게 분석하여 타겟 유입을 고도화합니다.</p>
+                    </div>
+                    <div class="flywheel-card animate-on-scroll">
+                        <div class="icon-box cyan">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+                        <h3>자체 재생 데이터 플라이휠</h3>
+                        <p>팬덤 확보 → 데이터 신호 상승 → 알고리즘 노출 다변화 → 새로운 팬 유입으로 이어지는 자가성장형 순환 고리를 설계합니다.</p>
+                    </div>
+                </div>
+
+                <!-- Flywheel Diagram -->
+                <div class="diagram-wrapper animate-on-scroll">
+                    <div class="diagram-container">
+                        <div class="node node-start">
+                            <div class="node-icon"><i class="fa-solid fa-video"></i></div>
+                            <span>정밀 타겟 영상 업로드</span>
+                        </div>
+                        <div class="arrow-connector"><i class="fa-solid fa-right-long"></i></div>
+                        <div class="node node-fandom">
+                            <div class="node-icon"><i class="fa-solid fa-heart"></i></div>
+                            <span>초기 팬덤 반응 (4시간 내)</span>
+                        </div>
+                        <div class="arrow-connector"><i class="fa-solid fa-right-long"></i></div>
+                        <div class="node node-algo">
+                            <div class="node-icon"><i class="fa-solid fa-robot"></i></div>
+                            <span>알고리즘 가속 신호 발생</span>
+                        </div>
+                        <div class="arrow-connector"><i class="fa-solid fa-right-long"></i></div>
+                        <div class="node node-bubble">
+                            <div class="node-icon"><i class="fa-solid fa-circle-nodes"></i></div>
+                            <span>필터 버블 락인 & 대중 추천</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4-7-30 Simulator Section -->
+        <section id="simulator" class="section simulator-section">
+            <div class="section-bg-glow"></div>
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">떡상 공학의 절대 법칙: <span class="text-gradient">4-7-30 시뮬레이터</span></h2>
+                    <p class="section-subtitle">공학박사들이 밝혀낸 데이터 공식. 당신의 수치를 대입하여 추천 노출 가능성을 시뮬레이션 하십시오.</p>
+                </div>
+                
+                <div class="simulator-layout">
+                    <!-- Controls Card -->
+                    <div class="sim-card controls-card animate-on-scroll">
+                        <h3><i class="fa-solid fa-sliders text-red"></i> 실시간 데이터 입력</h3>
+                        <p class="card-desc">업로드 상태를 가정하여 하단의 수치를 임의로 조정해보세요.</p>
+                        
+                        <div class="control-group">
+                            <div class="control-label">
+                                <span>업로드 후 경과 시간</span>
+                                <span class="control-val" id="val-time">4시간</span>
+                            </div>
+                            <input type="range" id="input-time" min="1" max="24" value="4" class="slider-input">
+                            <span class="range-hint">골든타임 기준: 4시간</span>
+                        </div>
+
+                        <div class="control-group">
+                            <div class="control-label">
+                                <span>노출 클릭률 (CTR)</span>
+                                <span class="control-val" id="val-ctr">4.5%</span>
+                            </div>
+                            <input type="range" id="input-ctr" min="1" max="20" step="0.5" value="4.5" class="slider-input">
+                            <span class="range-hint">성장 기준선: 7.0%</span>
+                        </div>
+
+                        <div class="control-group">
+                            <div class="control-label">
+                                <span>평균 시청 지속 시간 (AVD)</span>
+                                <span class="control-val" id="val-avd">20%</span>
+                            </div>
+                            <input type="range" id="input-avd" min="5" max="80" value="20" class="slider-input">
+                            <span class="range-hint">유지 기준선: 30.0%</span>
+                        </div>
+                    </div>
+
+                    <!-- Display Monitor Card -->
+                    <div class="sim-card display-card animate-on-scroll">
+                        <div class="display-header">
+                            <div class="scanner-light"></div>
+                            <span>ALGORITHM SIMULATOR LOG</span>
+                        </div>
+                        <div class="display-body">
+                            <!-- Circular Indicator -->
+                            <div class="gauge-box">
+                                <div class="gauge-svg-wrapper">
+                                    <svg class="gauge-ring" viewBox="0 0 120 120">
+                                        <circle class="gauge-bg" cx="60" cy="60" r="50"></circle>
+                                        <circle class="gauge-bar" cx="60" cy="60" r="50" id="gauge-score-bar"></circle>
+                                    </svg>
+                                    <div class="gauge-text">
+                                        <span id="gauge-score">35</span>
+                                        <span class="gauge-label">알고리즘 지수</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="result-message-box">
+                                <div class="result-status" id="result-status-title">💀 노출 급감 경보</div>
+                                <p class="result-desc" id="result-status-desc">초기 클릭률이 낮고 시청 지속성이 약하여 추천 피드 노출이 차단되는 단계입니다.</p>
+                            </div>
+
+                            <div class="recommendation-box">
+                                <h4><i class="fa-solid fa-circle-exclamation text-yellow"></i> 실시간 처방전</h4>
+                                <ul class="rec-list" id="rec-list">
+                                    <li>2시간 이내에 썸네일을 더욱 자극적이거나 직관적인 형태로 즉시 교체하세요.</li>
+                                    <li>초반 30초 내 이탈 원인을 분석하여 영상 도입부 편집 구조를 개선하십시오.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Thumbnail & Shorts Lab Section -->
+        <section id="thumbnail-lab" class="section lab-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">움직이는 썸네일 & <span class="text-gradient">쇼츠 실험실</span></h2>
+                    <p class="section-subtitle">노출 반응에 따라 썸네일을 즉시 교체하여 클릭률을 반등시키는 아카데미 특화 실전 비책</p>
+                </div>
+
+                <div class="lab-layout">
+                    <div class="lab-content animate-on-scroll">
+                        <div class="badge-accent red">THUMBNAIL A/B/C REALTIME TEST</div>
+                        <h3>데이터에 반응하는<br>다중 썸네일 전략</h3>
+                        <p>우리는 영상 하나를 업로드할 때 단 하나의 썸네일로 도박하지 않습니다. 반응 지표에 따라 즉각 교체할 수 있도록 최소 3개 이상의 다채로운 썸네일 안을 선제적으로 제작하고 실시간으로 테스팅하는 메커니즘을 습득합니다.</p>
+                        
+                        <ul class="lab-features">
+                            <li>
+                                <i class="fa-solid fa-circle-check text-red"></i> 
+                                <span><strong>다이내믹 CTR 반응 교체:</strong> 업로드 직후 2시간 동안 실시간 클릭률(CTR)이 7% 미만일 때 즉각 백업 썸네일 투입</span>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-circle-check text-purple"></i> 
+                                <span><strong>쇼츠 유입 깔대기 설계:</strong> 쇼츠 노출 알고리즘을 통해 롱폼 영상 및 메인 채널 유입 부스터 작동</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="lab-visual animate-on-scroll">
+                        <div class="thumbnail-test-card">
+                            <div class="card-header">
+                                <i class="fa-solid fa-chart-pie text-cyan"></i> 실시간 썸네일 스플릿 테스트 시뮬레이션
+                            </div>
+                            <div class="thumbnail-slider-wrapper">
+                                <!-- Thumb Cards -->
+                                <div class="thumb-card active" data-index="1" data-ctr="3.8%">
+                                    <div class="thumb-img-placeholder thumb-1">
+                                        <div class="thumb-overlay">기획안 1 (자극형 텍스트)</div>
+                                    </div>
+                                    <div class="thumb-meta">
+                                        <span class="name">썸네일 A</span>
+                                        <span class="ctr badge badge-warning">CTR 3.8%</span>
+                                    </div>
+                                </div>
+
+                                <div class="thumb-card" data-index="2" data-ctr="8.2%">
+                                    <div class="thumb-img-placeholder thumb-2">
+                                        <div class="thumb-overlay">기획안 2 (인물 클로즈업)</div>
+                                    </div>
+                                    <div class="thumb-meta">
+                                        <span class="name">썸네일 B</span>
+                                        <span class="ctr badge badge-success">CTR 8.2%</span>
+                                    </div>
+                                </div>
+
+                                <div class="thumb-card" data-index="3" data-ctr="5.4%">
+                                    <div class="thumb-img-placeholder thumb-3">
+                                        <div class="thumb-overlay">기획안 3 (호기심 유도)</div>
+                                    </div>
+                                    <div class="thumb-meta">
+                                        <span class="name">썸네일 C</span>
+                                        <span class="ctr badge badge-neutral">CTR 5.4%</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="thumbnail-test-action">
+                                <button class="btn btn-primary btn-sm btn-block" id="btn-next-thumbnail">
+                                    다른 썸네일로 실시간 교체해보기
+                                </button>
+                                <span class="action-info" id="thumbnail-feedback">현재 <strong>썸네일 A</strong>는 CTR이 3.8%로 저조하여 알고리즘 노출 중단 경보가 발생했습니다.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Future Bridge Section -->
+        <section id="bridge" class="section bridge-section">
+            <div class="section-bg-glow cyan-glow"></div>
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">유튜브는 성장의 <span class="text-gradient">시작점(Bridge)</span>이다</h2>
+                    <p class="section-subtitle">인플루언서는 최종 목적지가 아닙니다. 가속되는 AI 및 메타버스 시대를 리드할 최고의 실력 배양기입니다.</p>
+                </div>
+
+                <div class="bridge-grid">
+                    <div class="bridge-card animate-on-scroll">
+                        <div class="bridge-card-icon"><i class="fa-solid fa-microchip"></i></div>
+                        <h3>AI & 가상 크리에이터</h3>
+                        <p>텍스트, 이미지, 영상 생성 AI 툴을 융합하여 가상 인플루언서(Virtual Influencer)를 제작하고, 시각 데이터 피드백으로 페르소나를 진화시킵니다.</p>
+                    </div>
+
+                    <div class="bridge-card animate-on-scroll">
+                        <div class="bridge-card-icon"><i class="fa-solid fa-cubes"></i></div>
+                        <h3>메타버스 콘텐츠 기획력</h3>
+                        <p>3D 공간 내의 스토리텔링과 가상 공간 상호작용 설계 능력을 유튜브 숏폼/롱폼 콘텐츠 빌딩 블록을 통해 선제적으로 학습합니다.</p>
+                    </div>
+
+                    <div class="bridge-card animate-on-scroll">
+                        <div class="bridge-card-icon"><i class="fa-solid fa-chart-pie"></i></div>
+                        <h3>데이터 리터러시 역량</h3>
+                        <p>유튜브 채널의 세그먼트별 유입량, 체류 시간, 이탈률을 모니터링하며, 기업 및 서비스 마케팅을 혁신할 수준 높은 데이터 역량을 쌓습니다.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Curriculum Section -->
+        <section id="curriculum" class="section curriculum-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">공학박사 설계 <span class="text-gradient">8주 집중 코스</span></h2>
+                    <p class="section-subtitle">철저히 데이터 기반 프로세스로 짜여진, 감성 교육과는 궤를 달리하는 커리큘럼</p>
+                </div>
+
+                <div class="curriculum-accordion animate-on-scroll">
+                    <!-- Week 1 -->
+                    <div class="accordion-item active">
+                        <div class="accordion-header">
+                            <span class="week-num">WEEK 01-02</span>
+                            <h3>알고리즘 원리와 필터 버블의 매핑</h3>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </div>
+                        <div class="accordion-content">
+                            <p>추천 시스템이 사용자의 반응 데이터를 수집하고 분류하는 원리 학습. 메인 홈 노출 알고리즘 및 추천 인덱스 핵심 파라미터 매핑 기법을 다룹니다.</p>
+                        </div>
+                    </div>
+                    <!-- Week 2 -->
+                    <div class="accordion-item">
+                        <div class="accordion-header">
+                            <span class="week-num">WEEK 03-04</span>
+                            <h3>4-7-30 골든타임 데이터 모니터링 시스템 구축</h3>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </div>
+                        <div class="accordion-content">
+                            <p>업로드 후 4시간 동안의 클릭률(CTR)과 AVD 변화를 모니터링하여 병목 구간을 발견하는 노하우. 2시간 단위 신속 대응 처방 수립 프로세스를 전수합니다.</p>
+                        </div>
+                    </div>
+                    <!-- Week 3 -->
+                    <div class="accordion-item">
+                        <div class="accordion-header">
+                            <span class="week-num">WEEK 05-06</span>
+                            <h3>스플릿 썸네일 최적화 & 쇼츠 깔대기</h3>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </div>
+                        <div class="accordion-content">
+                            <p>A/B 테스트를 위한 멀티 썸네일 제작 기법 및 실제 적용. 쇼츠와 롱폼 채널 간 유기적 유입을 이끄는 타겟 트래픽 퍼널 설계 및 실습.</p>
+                        </div>
+                    </div>
+                    <!-- Week 4 -->
+                    <div class="accordion-item">
+                        <div class="accordion-header">
+                            <span class="week-num">WEEK 07-08</span>
+                            <h3>AI 크리에이터 역량 확장 & 최종 채널 설계</h3>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </div>
+                        <div class="accordion-content">
+                            <p>AI 영상 합성 툴 및 자동 대본 생성을 연계하여 생산성을 500% 극대화하는 법. 메타버스와 딥페이크 등 4차 산업 콘텐츠 크리에이션을 위한 가교 포트폴리오 완성.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA/Register Section -->
+        <section id="register" class="section register-section">
+            <div class="section-bg-glow purple-glow"></div>
+            <div class="container register-container">
+                <div class="register-content animate-on-scroll">
+                    <h2>지금, 데이터 기반의<br><span class="text-gradient">떡상 레이스</span>에 올라타세요</h2>
+                    <p>본 아카데미는 정밀한 밀착 멘토링을 위해 각 기수별 한정된 인원으로만 운영됩니다. 선착순 우선 면접 권한을 지금 선점하십시오.</p>
+                    <div class="quote-card">
+                        <p>“진정한 '떡상'은 단순히 조회수가 오르는 것이 아니라, 유튜브라는 정글 속에서 데이터를 읽는 눈을 기르고 자신의 창의성과 미래 비전을 키워나가는 과정에 있습니다.”</p>
+                        <span class="quote-author">《유튜브 떡상의 비밀》 저자 전상훈·최서연</span>
+                    </div>
+                </div>
+
+                <div class="register-form-box animate-on-scroll">
+                    <form id="enroll-form" class="enroll-form" novalidate>
+                        <h3>1:1 심층 매칭 무료 컨설팅 신청</h3>
+                        
+                        <div class="form-group">
+                            <label for="user-name">이름 <span class="required">*</span></label>
+                            <input type="text" id="user-name" placeholder="홍길동" required>
+                            <div class="error-msg">이름을 입력해주세요.</div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="user-phone">휴대폰 번호 <span class="required">*</span></label>
+                            <input type="tel" id="user-phone" placeholder="010-1234-5678" required>
+                            <div class="error-msg">정확한 휴대폰 번호를 입력해주세요.</div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="user-email">이메일 주소 <span class="required">*</span></label>
+                            <input type="email" id="user-email" placeholder="example@email.com" required>
+                            <div class="error-msg">유효한 이메일을 입력해주세요.</div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="channel-url">기존 채널 주소 (선택)</label>
+                            <input type="url" id="channel-url" placeholder="https://youtube.com/@yourchannel">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="interest-area">가장 관심 있는 교육 분야</label>
+                            <select id="interest-area">
+                                <option value="default" disabled selected>선택하세요</option>
+                                <option value="algorithm">유튜브 알고리즘 및 데이터 분석</option>
+                                <option value="thumbnail">썸네일 A/B 테스팅 및 기획</option>
+                                <option value="shorts">쇼츠 깔대기 유입 구축</option>
+                                <option value="ai-creator">AI 가상 인플루언서 및 메타버스</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">
+                            무료 컨설팅 신청하고 데이터북 받기 <i class="fa-solid fa-circle-arrow-right"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Success Modal -->
+    <div class="modal-overlay" id="success-modal">
+        <div class="modal-card">
+            <div class="modal-icon"><i class="fa-solid fa-circle-check"></i></div>
+            <h2>신청이 정상적으로 완료되었습니다!</h2>
+            <p>담당 데이터 크리에이터 멘토가 입력해주신 연락처로 24시간 이내에 1:1 진단 연락을 드릴 예정입니다.</p>
+            <p class="modal-sub">작성하신 이메일로 《유튜브 알고리즘 4-7-30 비밀 데이터 리포트(PDF)》를 발송해 드렸습니다.</p>
+            <button class="btn btn-primary" id="btn-close-modal">확인</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-info">
+                <div class="footer-logo">Y-FANDOM ACADEMY</div>
+                <p>본 아카데미의 커리큘럼 및 알고리즘 시뮬레이터 모델은 도서 《유튜브 떡상의 비밀》(전상훈·최서연 저, 경향BP)의 데이터 공식 및 특허 내용을 기반으로 제작되었습니다.</p>
+                <p class="copyright">&copy; 2026 Y-Fandom Academy. All rights reserved.</p>
+            </div>
+            <div class="footer-links">
+                <h4>관련 링크</h4>
+                <a href="#flywheel">팬덤 메커니즘</a>
+                <a href="#simulator">4-7-30 시뮬레이터</a>
+                <a href="#thumbnail-lab">썸네일 랩</a>
+                <a href="#curriculum">전체 커리큘럼</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="app.js"></script>
+</body>
+</html>
